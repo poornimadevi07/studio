@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/predict-bus-arrival-time.ts';
+import '@/ai/flows/fare-suggestion-location-time.ts';

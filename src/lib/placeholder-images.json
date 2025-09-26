@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "madurai-background",
+      "description": "A stylized image of Meenakshi Temple in Madurai at night",
+      "imageUrl": "https://images.unsplash.com/photo-1742316963395-e53cc234406a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxNYWR1cmFpJTIwdGVtcGxlJTIwbmlnaHR8ZW58MHx8fHwxNzU4ODcxOTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Madurai temple night"
+    }
+  ]
 }
